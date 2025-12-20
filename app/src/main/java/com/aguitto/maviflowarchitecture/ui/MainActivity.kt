@@ -1,4 +1,4 @@
-package com.aguitto.maviflowarchitecture
+package com.aguitto.maviflowarchitecture.ui
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
